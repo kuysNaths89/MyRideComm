@@ -1,0 +1,6 @@
+{
+  "name": "Packline",
+  "description": "Group ride live map and open-channel & push-to-talk voice intercom for riders.",
+  "requestFramePermissions": ["geolocation", "microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
